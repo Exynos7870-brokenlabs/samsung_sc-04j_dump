@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?> 
+ <!-- 
+   ~ Copyright (C) 2016 The Android Open Source Project 
+   ~ 
+   ~ Licensed under the Apache License, Version 2.0 (the "License"); 
+   ~ you may not use this file except in compliance with the License. 
+   ~ You may obtain a copy of the License at 
+   ~ 
+   ~      http://www.apache.org/licenses/LICENSE-2.0 
+   ~ 
+   ~ Unless required by applicable law or agreed to in writing, software 
+   ~ distributed under the License is distributed on an "AS IS" BASIS, 
+   ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
+   ~ See the License for the specific language governing permissions and 
+   ~ limitations under the License 
+   --> 
+  
+ <!-- 
+ This XML file declares which signature|privileged permissions should be granted to privileged 
+ applications that come with the platform 
+ --> 
+ <permissions> 
+     <privapp-permissions package="com.nttdocomo.android.bugreport"> 
+         <permission name="android.permission.DUMP"/> 
+         <permission name="android.permission.READ_LOGS"/> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.WRITE_APN_SETTINGS"/> 
+         <permission name="android.permission.GET_APP_OPS_STATS"/> 
+         <permission name="android.permission.PACKAGE_USAGE_STATS"/> 
+     </privapp-permissions> 
+ 
+     <privapp-permissions package="com.nttdocomo.android.databackup"> 
+         <permission name="android.permission.WRITE_MEDIA_STORAGE"/> 
+     </privapp-permissions> 
+
+     <privapp-permissions package="com.nttdocomo.android.areamail"> 
+         <permission name="android.permission.RECEIVE_EMERGENCY_BROADCAST"/> 
+         <permission name="android.permission.INTERACT_ACROSS_USERS"/> 
+         <permission name="android.permission.MANAGE_USERS"/> 
+     </privapp-permissions> 
+
+     <privapp-permissions package="com.nttdocomo.android.sdcardbackup"> 
+         <permission name="android.permission.WRITE_MEDIA_STORAGE"/> 
+     </privapp-permissions> 
+ 
+     <privapp-permissions package="com.nttdocomo.android.idmanager"> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.REAL_GET_TASKS"/>
+     </privapp-permissions> 
+ 
+     <privapp-permissions package="com.nttdocomo.android.devicehelp"> 
+         <permission name="android.permission.PACKAGE_USAGE_STATS"/> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.STOP_APP_SWITCHES"/> 
+         <permission name="android.permission.MANAGE_ACTIVITY_STACKS"/> 
+     </privapp-permissions> 
+
+ 
+ <!-- com.android.phone in privapp-permissions-platform.xml --> 
+ <!-- com.android.server.telecom in privapp-permissions-platform.xml --> 
+
+     <privapp-permissions package="com.nttdocomo.android.phonemotion"> 
+         <permission name="android.permission.BIND_INCALL_SERVICE"/> 
+         <permission name="android.permission.CONTROL_INCALL_EXPERIENCE"/> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+         <permission name="android.permission.CALL_PRIVILEGED"/> 
+         <permission name="android.permission.PACKAGE_USAGE_STATS"/> 
+         <permission name="android.permission.STOP_APP_SWITCHES"/> 
+         <permission name="android.permission.READ_DREAM_STATE"/> 
+     </privapp-permissions> 
+ 
+ <!-- com.android.dialer in privapp-permissions-platform.xml --> 
+     <privapp-permissions package="com.android.dialer"> 
+         <permission name="android.permission.INTERACT_ACROSS_USERS"/> 
+     </privapp-permissions> 
+     
+ <!-- com.android.contacts in privapp-permissions-platform.xml --> 
+     <privapp-permissions package="com.android.contacts"> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+         <permission name="android.permission.SET_PROCESS_LIMIT"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.dhome"> 
+         <permission name="android.permission.BIND_APPWIDGET"/>
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.docomoset"> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.cloudset"> 
+         <permission name="android.permission.WRITE_APN_SETTINGS"/>
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.mascot"> 
+         <permission name="android.permission.CAPTURE_AUDIO_HOTWORD"/> 
+         <permission name="android.permission.PACKAGE_USAGE_STATS"/> 
+         <permission name="android.permission.STOP_APP_SWITCHES"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.schedulememo"> 
+         <permission name="android.permission.WRITE_MEDIA_STORAGE"/>
+     </privapp-permissions> 
+     
+     <privapp-permissions package="jp.co.nttdocomo.lcsapp"> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.STOP_APP_SWITCHES"/> 
+         <permission name="android.permission.WRITE_APN_SETTINGS"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.applicationmanager"> 
+         <permission name="android.permission.PACKAGE_USAGE_STATS"/> 
+         <permission name="android.permission.INSTALL_PACKAGES"/> 
+         <permission name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.tapandpay"> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.MANAGE_USERS"/> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.dmenu2"> 
+         <permission name="android.permission.REAL_GET_TASKS"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="jp.co.nttdocomo.anshinmode"> 
+         <permission name="android.permission.REAL_GET_TASKS"/> 
+         <permission name="android.permission.MANAGE_USERS"/> 
+         <permission name="android.permission.INTERACT_ACROSS_USERS"/> 
+         <permission name="android.permission.REBOOT"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.gs.utility_sha2"> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.remotelock"> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+         <permission name="android.permission.WRITE_SECURE_SETTINGS"/> 
+         <permission name="android.permission.INTERACT_ACROSS_USERS"/> 
+         <permission name="android.permission.MANAGE_USERS"/> 
+         <permission name="android.permission.CRYPT_KEEPER"/> 
+         <permission name="android.permission.MANAGE_DEVICE_ADMINS"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.nttdocomo.android.wipe"> 
+         <permission name="android.permission.MODIFY_PHONE_STATE"/> 
+         <permission name="android.permission.REBOOT"/> 
+         <permission name="android.permission.INTERACT_ACROSS_USERS"/> 
+         <permission name="android.permission.MANAGE_USERS"/> 
+         <permission name="android.permission.MANAGE_DEVICE_ADMINS"/> 
+     </privapp-permissions> 
+     
+     <privapp-permissions package="com.facebook.system"> 
+         <permission name="android.permission.INSTALL_PACKAGES"/> 
+         <permission name="android.permission.DELETE_PACKAGES"/> 
+         <permission name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/> 
+         <permission name="android.permission.REAL_GET_TASKS"/> 
+     </privapp-permissions>
+
+     <privapp-permissions package="com.nttdocomo.android.apnsw"> 
+         <permission name="android.permission.WRITE_APN_SETTINGS"/>  
+     </privapp-permissions>
+
+     <privapp-permissions package="com.nttdocomo.android.mediaplayer"> 
+         <permission name="android.permission.WRITE_MEDIA_STORAGE"/>  
+     </privapp-permissions>
+
+ </permissions> 

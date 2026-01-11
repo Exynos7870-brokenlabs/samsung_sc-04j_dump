@@ -1,0 +1,15 @@
+<!--
+This XML file declares which signature|privileged permissions should be granted to privileged
+applications that come with the platform
+-->
+<permissions>
+    <privapp-permissions package="com.samsung.android.app.dtv.isdbt">
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+        <permission name="android.permission.CALL_PRIVILEGED"/>
+        <permission name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+        <permission name="android.permission.WRITE_MEDIA_STORAGE"/>
+        <permission name="android.permission.UPDATE_DEVICE_STATS"/>
+		<permission name="android.permission.SET_PROCESS_LIMIT"/>
+		<permission name="com.samsung.android.permission.SAMSUNG_INTERNAL_SYSTEM_WINDOW"/>
+    </privapp-permissions>
+</permissions>
